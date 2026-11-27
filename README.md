@@ -40,7 +40,11 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\resources\texlive\Get-
 - 右键引用或按 Ctrl+Shift+C，按 Zotero 个人或群组文库的集合层级浏览。可在当前分类搜索。引用快照随工程保存。
 - 西交模板的封面信息可在模板菜单填写。两套模板的来源、许可和适配说明见 template。
 
-## 构建
+## 源码与构建
+
+- [Windows 桌面程序](desktop/) · [编辑器界面和 PDF 预览](renderer/)
+- [LaTeX 模板](template/) · [Zotero 桥接插件](zotero-plugin/)
+- [安装与打包](packaging/README.md) · [测试](qa/) · [维护文档](维护文档.md)
 
 需要 Node.js 24、pnpm 11 和 Inno Setup。运行以下命令启动开发版。
 
